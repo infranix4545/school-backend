@@ -1,0 +1,40 @@
+{
+  "email": "-",
+  "phone": "0",
+  "contact_person": "-",
+  "status": 1,
+  "deleted": false,
+  "bio_img": "",
+  "board_name": "-",
+  "id": 67,
+  "affiliation_no": "1234",
+  "name": "Harsh Kumar",
+  "password": "-",
+  "db_name": "",
+  "user_name": "-",
+  "website": "india.com",
+  "board": 1,
+  "short_name": "india",
+  "branch_code": "12121",
+  "desc": "<p>test</p>",
+  "address": "First Floor, Y-Square, opp. S.K Motors\nFirst Floor, Y-Square, opp. S.K Motors",
+  "state": "Uttar Pradesh",
+  "city": "Lucknow*",
+  "lat": 0,
+  "long": 0,
+  "logo_name": "Harsh_logo913632.png",
+  "cover_name": "Harsh_cover194442.png",
+  "login_img": "Harsh_login524946.png",
+  "admin_url": "adminindia.com",
+  "updatedAt": "2025-04-07T10:34:40.497Z",
+  "createdAt": "2025-04-07T10:34:40.497Z",
+  "transport_exempt": {
+    "exempt_month": "4,5"
+  },
+  "rte": {
+    "amount": 500,
+    "fee_head": "-10",
+    "exemption": "0",
+    "fee_head_name": "Tuition Fee (RTE)"
+  }
+}

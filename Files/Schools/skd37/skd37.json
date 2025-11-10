@@ -1,0 +1,82 @@
+{
+  "id": 37,
+  "name": "SKD College",
+  "email": "harsh.infranix@gmail.com",
+  "phone": "9080394809",
+  "contact_person": "Piyush Kumar",
+  "password": "$2b$10$SitLiZyebTYl2SZevgDJuuENtXt20lbq5sz.i3lMFLKbkH6yzXpWK",
+  "db_name": "skd37",
+  "status": 1,
+  "deleted": false,
+  "website": "skdacademia.org",
+  "board": 1,
+  "affiliation_no": 1234,
+  "branch_code": "1234",
+  "short_name": "SKD",
+  "desc": "<p>This is master school db of test skd</p>",
+  "bio_img": "UPHdrHJR.png",
+  "address": "This is master Address",
+  "state": "Arunachal Pradesh",
+  "city": "Naharlagun",
+  "lat": 0,
+  "long": 0,
+  "logo_name": "SKD_logo937373.png",
+  "cover_name": "SKD_cover678721.png",
+  "createdAt": "2025-01-29T09:54:02.702Z",
+  "updatedAt": "2025-01-29T10:44:32.122Z",
+  "contact_info": [
+    {
+      "id": 1,
+      "type": 10,
+      "primary": true,
+      "name": "Piyush Kumar",
+      "email": "harsh.infranix@gmail.com",
+      "phone": "9080394809",
+      "qualification": "PHD",
+      "profile": "Piyush484141.png",
+      "message": null,
+      "deleted": false,
+      "createdAt": "2025-01-29T09:54:50.962Z",
+      "updatedAt": "2025-01-29T10:17:22.983Z",
+      "m_designation": null,
+      "pic_file": ""
+    }
+  ],
+  "shift_settings": [
+    {
+      "id": 1,
+      "shift_from": "09:00",
+      "shift_to": "14:00",
+      "session_from": 4,
+      "session_to": 3,
+      "period": "30",
+      "interval": "35",
+      "break_after": "5",
+      "week_off_from": "0",
+      "week_off_to": "0",
+      "deleted": false,
+      "createdAt": "2025-01-29T09:56:01.658Z",
+      "updatedAt": "2025-01-29T09:56:01.658Z"
+    }
+  ],
+  "m_id": 37,
+  "week_off_from": "0",
+  "week_off_to": "0",
+  "session_to": 3,
+  "session_from": 4,
+  "reg_db_name": "skd37",
+  "step": 0,
+  "session_data": {
+    "avatar": "",
+    "userName": "admin",
+    "authority": [
+      "Admin"
+    ],
+    "expirationTime": 1738148498667,
+    "db_name": "admin",
+    "id": 1,
+    "session_year": false
+  },
+  "logo": "",
+  "cover": ""
+}

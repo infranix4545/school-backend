@@ -1,0 +1,82 @@
+{
+  "id": 36,
+  "name": "Pioneer Montessori School",
+  "email": "harsh.infranix@gmail.com",
+  "phone": "9452778998",
+  "contact_person": "Harsh",
+  "password": "$2b$10$3ksWpC0o1SJw5Z4fTVzaj.VMRV7p60/a8Rz4KC4A1s615DRvKiTX2",
+  "db_name": "pis36",
+  "status": 1,
+  "deleted": false,
+  "website": "pioneermontessori.in",
+  "board": 1,
+  "affiliation_no": 1234,
+  "branch_code": "1234",
+  "short_name": "PIS",
+  "desc": "<p>This is master db</p>",
+  "bio_img": "",
+  "address": "Test",
+  "state": "Uttar Pradesh",
+  "city": "Lucknow*",
+  "lat": 0,
+  "long": 0,
+  "logo_name": "Pioneer_logo114257.png",
+  "cover_name": "Pioneer_cover438988.png",
+  "createdAt": "2025-01-29T07:50:55.342Z",
+  "updatedAt": "2025-01-29T07:54:10.505Z",
+  "contact_info": [
+    {
+      "id": 1,
+      "type": 10,
+      "primary": true,
+      "name": "Harsh",
+      "email": "harsh.infranix@gmail.com",
+      "phone": "9452778998",
+      "qualification": "PHD",
+      "profile": "Harsh769598.png",
+      "message": null,
+      "deleted": false,
+      "createdAt": "2025-01-29T07:54:10.500Z",
+      "updatedAt": "2025-01-29T07:54:10.500Z",
+      "m_designation": null,
+      "pic_file": ""
+    }
+  ],
+  "shift_settings": [
+    {
+      "id": 1,
+      "shift_from": "09:00",
+      "shift_to": "01:00",
+      "session_from": 4,
+      "session_to": 3,
+      "period": "30",
+      "interval": "25",
+      "break_after": "4",
+      "week_off_from": "0",
+      "week_off_to": "0",
+      "deleted": false,
+      "createdAt": "2025-01-29T08:46:41.521Z",
+      "updatedAt": "2025-01-29T08:46:41.521Z"
+    }
+  ],
+  "m_id": 36,
+  "week_off_from": "0",
+  "week_off_to": "0",
+  "session_to": 3,
+  "session_from": 4,
+  "reg_db_name": "pis36",
+  "step": 0,
+  "session_data": {
+    "avatar": "",
+    "userName": "admin",
+    "authority": [
+      "Admin"
+    ],
+    "expirationTime": 1738145178071,
+    "db_name": "admin",
+    "id": 1,
+    "session_year": false
+  },
+  "logo": "",
+  "cover": ""
+}

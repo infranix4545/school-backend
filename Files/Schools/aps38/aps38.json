@@ -1,0 +1,85 @@
+{
+  "id": 1,
+  "m_school_id": 38,
+  "name": "Army Public School",
+  "email": "harsh.infranix@gmail.com",
+  "phone": "9087329473",
+  "contact_person": "Test",
+  "password": "$2b$10$NeaTEYsN./JwAzXEX5smO.9XFzOInQIYIeSY8qn3QM009pN3ALNam",
+  "db_name": "aps38",
+  "status": 1,
+  "deleted": false,
+  "website": "apslbslko.ac.in",
+  "board": 1,
+  "affiliation_no": "1234",
+  "branch_code": "aps123",
+  "short_name": "lko876",
+  "desc": "<p>This is Army Public School Master_db override by local</p>",
+  "bio_img": "",
+  "address": "This is master_db override by local",
+  "state": "Uttar Pradesh",
+  "city": "Lucknow*",
+  "lat": 0,
+  "long": 0,
+  "logo_name": "Army_logo141115.png",
+  "cover_name": "Army_cover482651.png",
+  "createdAt": "2025-01-29T11:06:34.709Z",
+  "updatedAt": "2025-01-29T11:07:49.538Z",
+  "contact_info": [
+    {
+      "id": 1,
+      "type": 7,
+      "primary": true,
+      "name": "Test LINNNN",
+      "email": "harsh.infranix@gmail.com",
+      "phone": "9087329473",
+      "qualification": "PHD",
+      "profile": "Test437448.png",
+      "message": null,
+      "deleted": false,
+      "createdAt": "2025-01-29T11:06:11.658Z",
+      "updatedAt": "2025-01-29T11:06:11.658Z",
+      "m_designation": {
+        "designation": "PRO"
+      },
+      "pic_file": ""
+    }
+  ],
+  "shift_settings": [
+    {
+      "id": 1,
+      "shift_from": "09:00",
+      "shift_to": "14:00",
+      "session_from": 4,
+      "session_to": 3,
+      "period": "35",
+      "interval": "30",
+      "break_after": "4",
+      "week_off_from": "0",
+      "week_off_to": "0",
+      "deleted": false,
+      "createdAt": "2025-01-29T11:06:34.743Z",
+      "updatedAt": "2025-01-29T11:06:34.743Z"
+    }
+  ],
+  "m_id": 38,
+  "week_off_from": "0",
+  "week_off_to": "0",
+  "session_to": 3,
+  "session_from": 4,
+  "reg_db_name": "aps38",
+  "step": 1,
+  "session_data": {
+    "avatar": "",
+    "userName": "Army Public School",
+    "authority": [
+      "School"
+    ],
+    "expirationTime": 1738229199552,
+    "db_name": "aps38",
+    "id": 38,
+    "session_year": "2025-26"
+  },
+  "logo": "",
+  "cover": ""
+}

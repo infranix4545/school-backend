@@ -1,0 +1,40 @@
+{
+  "email": "-",
+  "phone": "0",
+  "contact_person": "-",
+  "status": 1,
+  "deleted": false,
+  "bio_img": "",
+  "board_name": "-",
+  "id": 83,
+  "affiliation_no": "324",
+  "name": "Harsh Kumar",
+  "password": "-",
+  "db_name": "",
+  "user_name": "-",
+  "website": "asdasd",
+  "board": 1,
+  "short_name": "sdfsf",
+  "branch_code": "23432",
+  "desc": "<p>sdfsdf</p>",
+  "address": "First Floor, Y-Square, opp. S.K Motors\nFirst Floor, Y-Square, opp. S.K Motors",
+  "state": "Uttar Pradesh",
+  "city": "Lucknow*",
+  "lat": 0,
+  "long": 0,
+  "logo_name": "Harsh_logo655816.png",
+  "cover_name": "Harsh_cover435256.png",
+  "login_img": "Harsh_login915582.png",
+  "admin_url": "asdasd",
+  "updatedAt": "2025-04-08T07:05:40.483Z",
+  "createdAt": "2025-04-08T07:05:40.483Z",
+  "transport_exempt": {
+    "exempt_month": "4,5"
+  },
+  "rte": {
+    "amount": 500,
+    "fee_head": "-10",
+    "exemption": "0",
+    "fee_head_name": "Tuition Fee (RTE)"
+  }
+}

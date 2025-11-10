@@ -1,0 +1,84 @@
+{
+  "id": 39,
+  "name": "PPPP",
+  "email": "test@gmail.com",
+  "phone": "9675234567",
+  "contact_person": "yyyzzz",
+  "password": "$2b$10$5WwsFMfQrVkS94Q.PPzyNOBYZXu5/Yn/TxYZa0vYL2Bj5/pqyh2iW",
+  "db_name": "ppp_testing39",
+  "status": 1,
+  "deleted": false,
+  "website": "p.com",
+  "board": 1,
+  "affiliation_no": "1212",
+  "branch_code": "PWW",
+  "short_name": "ppp_testing",
+  "desc": "<p>Test</p>",
+  "bio_img": "",
+  "address": "Test",
+  "state": "Uttar Pradesh",
+  "city": "Lucknow*",
+  "lat": 0,
+  "long": 0,
+  "logo_name": "PPPP_logo566898.png",
+  "cover_name": "PPPP_cover268163.png",
+  "createdAt": "2025-01-30T09:25:46.634Z",
+  "updatedAt": "2025-02-03T07:01:01.031Z",
+  "contact_info": [
+    {
+      "id": 1,
+      "type": 7,
+      "primary": true,
+      "name": "yyyzzzzxxx",
+      "email": "test@gmail.com",
+      "phone": "9675234567",
+      "qualification": "PHD",
+      "profile": "pp449513.png",
+      "message": null,
+      "deleted": false,
+      "createdAt": "2025-01-30T09:27:11.092Z",
+      "updatedAt": "2025-02-03T07:01:01.030Z",
+      "m_designation": {
+        "designation": "PRO"
+      },
+      "pic_file": ""
+    }
+  ],
+  "shift_settings": [
+    {
+      "id": 1,
+      "shift_from": "08:00",
+      "shift_to": "14:00",
+      "session_from": 4,
+      "session_to": 3,
+      "period": "30",
+      "interval": "35",
+      "break_after": "5",
+      "week_off_from": "0",
+      "week_off_to": "0",
+      "deleted": false,
+      "createdAt": "2025-01-30T09:28:01.665Z",
+      "updatedAt": "2025-02-03T07:00:27.588Z"
+    }
+  ],
+  "m_id": 39,
+  "week_off_from": "0",
+  "week_off_to": "0",
+  "session_to": 3,
+  "session_from": 4,
+  "reg_db_name": "ppp_testing39",
+  "step": 1,
+  "session_data": {
+    "avatar": "",
+    "userName": "admin",
+    "authority": [
+      "Admin"
+    ],
+    "expirationTime": 1738566951109,
+    "db_name": "admin",
+    "id": 1,
+    "session_year": false
+  },
+  "logo": "",
+  "cover": ""
+}

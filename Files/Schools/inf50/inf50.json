@@ -1,0 +1,40 @@
+{
+  "email": "-",
+  "phone": "0",
+  "contact_person": "-",
+  "status": 1,
+  "deleted": false,
+  "admin_url": "-",
+  "bio_img": "",
+  "board_name": "-",
+  "id": 50,
+  "affiliation_no": "324",
+  "name": "Harsh Kumar",
+  "password": "-",
+  "db_name": "",
+  "user_name": "-",
+  "website": "docs.google.com",
+  "board": 1,
+  "short_name": "INF",
+  "branch_code": "234",
+  "desc": "<p>test</p>",
+  "address": "First Floor, Y-Square, opp. S.K Motors\nFirst Floor, Y-Square, opp. S.K Motors",
+  "state": "Assam",
+  "city": "Guwahati",
+  "lat": 0,
+  "long": 0,
+  "logo_name": "Harsh_logo553792.png",
+  "cover_name": "Harsh_cover613164.png",
+  "login_img": "Harsh_login148185.png",
+  "updatedAt": "2025-03-06T12:05:43.029Z",
+  "createdAt": "2025-03-06T12:05:43.029Z",
+  "transport_exempt": {
+    "exempt_month": "4,5"
+  },
+  "rte": {
+    "amount": 500,
+    "fee_head": "-10",
+    "exemption": "0",
+    "fee_head_name": "Tuition Fee (RTE)"
+  }
+}

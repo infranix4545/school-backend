@@ -1,0 +1,40 @@
+{
+  "email": "-",
+  "phone": "0",
+  "contact_person": "-",
+  "status": 1,
+  "deleted": false,
+  "admin_url": "-",
+  "bio_img": "",
+  "board_name": "-",
+  "id": 46,
+  "affiliation_no": "345",
+  "name": "Harsh Kumar",
+  "password": "-",
+  "db_name": "",
+  "user_name": "-",
+  "website": "www.lko.com",
+  "board": 1,
+  "short_name": "res",
+  "branch_code": "456",
+  "desc": "<p>test</p>",
+  "address": "First Floor, Y-Square, opp. S.K Motors\nFirst Floor, Y-Square, opp. S.K Motors",
+  "state": "Chandigarh",
+  "city": "Chandigarh*",
+  "lat": 0,
+  "long": 0,
+  "logo_name": "Harsh_logo477888.png",
+  "cover_name": "Harsh_cover325892.png",
+  "login_img": "Harsh_login778983.png",
+  "updatedAt": "2025-03-06T09:20:13.084Z",
+  "createdAt": "2025-03-06T09:20:13.084Z",
+  "transport_exempt": {
+    "exempt_month": "4,5"
+  },
+  "rte": {
+    "amount": 500,
+    "fee_head": "-10",
+    "exemption": "0",
+    "fee_head_name": "Tuition Fee (RTE)"
+  }
+}

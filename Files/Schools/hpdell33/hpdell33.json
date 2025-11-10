@@ -1,0 +1,40 @@
+{
+  "email": "-",
+  "phone": "0",
+  "contact_person": "-",
+  "status": 1,
+  "deleted": false,
+  "admin_url": "-",
+  "bio_img": "",
+  "board_name": "-",
+  "id": 33,
+  "affiliation_no": "45",
+  "name": "Harsh Kumar",
+  "password": "-",
+  "db_name": "",
+  "user_name": "-",
+  "website": "systemroles.in",
+  "board": 1,
+  "short_name": "hpdell",
+  "branch_code": "345",
+  "desc": "<p>test</p>",
+  "address": "First Floor, Y-Square, opp. S.K Motors\nFirst Floor, Y-Square, opp. S.K Motors",
+  "state": "Karnatka",
+  "city": "Mysore",
+  "lat": 0,
+  "long": 0,
+  "logo_name": "Harsh_logo233928.png",
+  "cover_name": "Harsh_cover143189.png",
+  "login_img": "Harsh_login129338.png",
+  "updatedAt": "2025-03-03T11:58:18.785Z",
+  "createdAt": "2025-03-03T11:58:18.785Z",
+  "transport_exempt": {
+    "exempt_month": "4,5"
+  },
+  "rte": {
+    "amount": 500,
+    "fee_head": "-10",
+    "exemption": "0",
+    "fee_head_name": "Tuition Fee (RTE)"
+  }
+}

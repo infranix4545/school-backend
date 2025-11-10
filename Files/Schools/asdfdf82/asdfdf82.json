@@ -1,0 +1,40 @@
+{
+  "email": "-",
+  "phone": "0",
+  "contact_person": "-",
+  "status": 1,
+  "deleted": false,
+  "bio_img": "",
+  "board_name": "-",
+  "id": 82,
+  "affiliation_no": "23213",
+  "name": "Harsh Kumar",
+  "password": "-",
+  "db_name": "",
+  "user_name": "-",
+  "website": "asd",
+  "board": 1,
+  "short_name": "asdfdf",
+  "branch_code": "324324",
+  "desc": "<p>test</p>",
+  "address": "First Floor, Y-Square, opp. S.K Motors\nFirst Floor, Y-Square, opp. S.K Motors",
+  "state": "Dadra and Nagar Haveli",
+  "city": "Silvassa*",
+  "lat": 0,
+  "long": 0,
+  "logo_name": "Harsh_logo887931.png",
+  "cover_name": "Harsh_cover816138.png",
+  "login_img": "Harsh_login494638.png",
+  "admin_url": "asdasd",
+  "updatedAt": "2025-04-08T07:04:01.918Z",
+  "createdAt": "2025-04-08T07:04:01.918Z",
+  "transport_exempt": {
+    "exempt_month": "4,5"
+  },
+  "rte": {
+    "amount": 500,
+    "fee_head": "-10",
+    "exemption": "0",
+    "fee_head_name": "Tuition Fee (RTE)"
+  }
+}

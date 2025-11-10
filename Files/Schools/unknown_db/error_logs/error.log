@@ -1,0 +1,6 @@
+2025-09-10 11:26:54  EC:1, R:/school-login, F:school_login_func, DB:undefined, UID:undefined, UN:
+         ERROR:SyntaxError: Unexpected token 'o', "[object Obj"... is not valid JSON
+
+2025-09-10 11:29:53  EC:1, R:/school-login, F:school_login_func, DB:undefined, UID:undefined, UN:
+         ERROR:SequelizeDatabaseError: in an aggregate with DISTINCT, ORDER BY expressions must appear in argument list
+

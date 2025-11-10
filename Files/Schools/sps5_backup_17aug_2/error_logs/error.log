@@ -1,0 +1,228 @@
+2025-08-19 09:34:12  EC:1,R:/submit-st-marks,F:submit_st_marks_func
+         ERROR:TypeError: Cannot read properties of undefined (reading 'filter')
+
+2025-08-19 09:34:44  EC:1,R:/submit-st-marks,F:submit_st_marks_func
+         ERROR:TypeError: Cannot read properties of undefined (reading 'filter')
+
+2025-08-28 07:21:42  EC:1,R:/submit-st-marks,F:submit_st_marks_func
+         ERROR:SequelizeDatabaseError: invalid input syntax for integer: ""
+
+2025-08-28 07:23:10  EC:1,R:/submit-st-marks,F:submit_st_marks_func
+         ERROR:SequelizeDatabaseError: invalid input syntax for integer: ""
+
+2025-08-28 07:24:03  EC:1,R:/submit-st-marks,F:submit_st_marks_func
+         ERROR:SequelizeDatabaseError: invalid input syntax for integer: ""
+
+2025-08-28 07:24:49  EC:1,R:/submit-st-marks,F:submit_st_marks_func
+         ERROR:SequelizeDatabaseError: invalid input syntax for integer: ""
+
+2025-09-03 08:51:04  EC:1,R:/student-reset-password,F:reset_student_password
+         ERROR:Email is missing, cannot send email
+
+2025-09-05 10:06:15  EC:1,R:/submit-exam-schedule-values,F:submit_exam_schedule_values_func
+         ERROR:Error: WHERE parameter "id" has invalid "undefined" value
+
+2025-09-05 10:31:44  EC:1,R:/submit-exam-schedule-values,F:submit_exam_schedule_values_func
+         ERROR:Error: WHERE parameter "id" has invalid "undefined" value
+
+2025-09-06 06:34:33  EC:1,R:/submit-st-marks,F:submit_st_marks_func
+         ERROR:SequelizeDatabaseError: column "session" does not exist
+
+2025-09-08 08:48:06  EC:1, R:/student-reset-password, F:reset_student_password, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:Email is missing, cannot send email
+
+2025-09-08 08:49:59  EC:1, R:/student-reset-password, F:reset_student_password, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:Email is missing, cannot send email
+
+2025-09-08 08:50:23  EC:1, R:/student-reset-password, F:reset_student_password, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:Email is missing, cannot send email
+
+2025-09-09 09:16:55  EC:1, R:/create-st-transaction, F:create_st_transaction, DB:sps5_backup_17aug_2, UID:undefined, UN:undefined
+         ERROR:SequelizeDatabaseError: invalid input syntax for integer: "5.55"
+
+2025-09-09 09:25:30  EC:1, R:/create-st-transaction, F:create_st_transaction, DB:sps5_backup_17aug_2, UID:undefined, UN:undefined
+         ERROR:SequelizeDatabaseError: column "nan" does not exist
+
+2025-11-04 05:49:40  EC:1, R:/submit_staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: relation "staff_attendances" does not exist
+
+2025-11-04 05:54:59  EC:1, R:/submit_staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: relation "staff_attendances" does not exist
+
+2025-11-04 06:03:59  EC:1, R:/submit_staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: column "p_id" of relation "staff_attendance" does not exist
+
+2025-11-04 06:04:54  EC:1, R:/submit_staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: column "p_id" of relation "staff_attendance" does not exist
+
+2025-11-04 06:07:14  EC:1, R:/submit_staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: relation "staff_attendance" does not exist
+
+2025-11-04 06:09:03  EC:1, R:/submit_staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: column "p_id" of relation "staff_attendances" does not exist
+
+2025-11-04 06:10:05  EC:1, R:/submit_staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: column "p_id" of relation "staff_attendances" does not exist
+
+2025-11-04 06:16:40  EC:1, R:/submit_staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: column "p_id" of relation "staff_attendances" does not exist
+
+2025-11-04 06:26:10  EC:1, R:/submit_staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: column "p_id" of relation "staff_attendances" does not exist
+
+2025-11-04 06:30:32  EC:1, R:/submit_staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: column "p_id" of relation "staff_attendances" does not exist
+
+2025-11-04 06:31:46  EC:1, R:/submit_staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: column "createdAt" of relation "staff_attendances" does not exist
+
+2025-11-04 06:32:04  EC:1, R:/submit_staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: column "createdAt" of relation "staff_attendances" does not exist
+
+2025-11-04 06:38:14  EC:1, R:/submit_staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: column "createdAt" of relation "staff_attendances" does not exist
+
+2025-11-04 06:44:09  EC:1, R:/submit_staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: column "createdAt" of relation "staff_attendances" does not exist
+
+2025-11-04 06:47:35  EC:1, R:/submit_staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: null value in column "id" violates not-null constraint
+
+2025-11-04 06:49:10  EC:1, R:/submit_staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: null value in column "id" violates not-null constraint
+
+2025-11-04 06:50:13  EC:1, R:/submit_staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: null value in column "id" violates not-null constraint
+
+2025-11-04 06:52:08  EC:1, R:/submit_staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: null value in column "id" violates not-null constraint
+
+2025-11-04 06:54:51  EC:1, R:/submit_staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: null value in column "id" violates not-null constraint
+
+2025-11-04 06:56:10  EC:1, R:/submit_staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: null value in column "id" violates not-null constraint
+
+2025-11-04 06:57:37  EC:1, R:/submit_staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: null value in column "id" violates not-null constraint
+
+2025-11-04 06:58:08  EC:1, R:/submit_staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: null value in column "id" violates not-null constraint
+
+2025-11-04 06:59:33  EC:1, R:/submit_staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: relation "staff_attendances" does not exist
+
+2025-11-04 10:25:28  EC:1, R:/submit-staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Cannot read properties of undefined (reading 'length')
+
+2025-11-04 10:38:52  EC:1, R:/submit-staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Cannot read properties of undefined (reading 'length')
+
+2025-11-04 10:41:01  EC:1, R:/submit-staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Cannot read properties of undefined (reading 'length')
+
+2025-11-04 10:46:39  EC:1, R:/submit-staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Cannot read properties of undefined (reading 'length')
+
+2025-11-04 10:46:39  EC:1, R:/submit-staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Cannot read properties of undefined (reading 'length')
+
+2025-11-04 10:46:40  EC:1, R:/submit-staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Cannot read properties of undefined (reading 'length')
+
+2025-11-04 11:15:43  EC:1, R:/submit-staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Cannot read properties of undefined (reading 'length')
+
+2025-11-04 11:15:47  EC:1, R:/submit-staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Cannot read properties of undefined (reading 'length')
+
+2025-11-06 11:40:21  EC:1, R:/submit-attendance-values, F:submit_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Cannot read properties of undefined (reading 'length')
+
+2025-11-06 11:41:19  EC:1, R:/submit-attendance-values, F:submit_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Cannot read properties of undefined (reading 'length')
+
+2025-11-06 11:41:40  EC:1, R:/submit-attendance-values, F:submit_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Cannot read properties of undefined (reading 'length')
+
+2025-11-07 10:19:20  EC:1, R:/submit-attendance-values, F:submit_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Cannot read properties of undefined (reading 'length')
+
+2025-11-08 09:57:03  EC:1, R:/submit-staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: invalid input syntax for integer: "EMP-00030"
+
+2025-11-08 09:58:35  EC:1, R:/submit-staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: invalid input syntax for integer: "EMP-00030"
+
+2025-11-08 10:00:26  EC:1, R:/submit-staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: invalid input syntax for integer: "EMP-00030"
+
+2025-11-08 10:04:45  EC:1, R:/submit-attendance-values, F:submit_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Cannot read properties of undefined (reading 'length')
+
+2025-11-08 10:04:59  EC:1, R:/submit-attendance-values, F:submit_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Cannot read properties of undefined (reading 'length')
+
+2025-11-08 10:06:01  EC:1, R:/submit-attendance-values, F:submit_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Cannot read properties of undefined (reading 'length')
+
+2025-11-08 10:06:59  EC:1, R:/submit-attendance-values, F:submit_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Cannot read properties of undefined (reading 'length')
+
+2025-11-08 10:08:16  EC:1, R:/submit-attendance-values, F:submit_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Cannot read properties of undefined (reading 'length')
+
+2025-11-08 10:09:28  EC:1, R:/submit-attendance-values, F:submit_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Cannot read properties of undefined (reading 'length')
+
+2025-11-08 10:11:21  EC:1, R:/submit-attendance-values, F:submit_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Cannot read properties of undefined (reading 'length')
+
+2025-11-08 10:12:40  EC:1, R:/submit-attendance-values, F:submit_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Cannot read properties of undefined (reading 'length')
+
+2025-11-08 10:13:12  EC:1, R:/submit-attendance-values, F:submit_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Cannot read properties of undefined (reading 'length')
+
+2025-11-08 10:16:40  EC:1, R:/submit-attendance-values, F:submit_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Cannot read properties of undefined (reading 'length')
+
+2025-11-08 10:16:43  EC:1, R:/submit-attendance-values, F:submit_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Cannot read properties of undefined (reading 'length')
+
+2025-11-08 10:22:59  EC:1, R:/submit-staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: invalid input syntax for integer: "EMP-00109"
+
+2025-11-08 10:28:18  EC:1, R:/submit-staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: invalid input syntax for integer: "EMP-00109"
+
+2025-11-08 11:46:08  EC:1, R:/submit-staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: invalid input syntax for integer: "EMP-00081"
+
+2025-11-08 12:47:29  EC:1, R:/submit-staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: invalid input syntax for integer: "EMP-00040"
+
+2025-11-08 12:48:18  EC:1, R:/submit-staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: invalid input syntax for integer: "EMP-00040"
+
+2025-11-08 12:48:55  EC:1, R:/submit-staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: invalid input syntax for integer: "EMP-00040"
+
+2025-11-08 12:49:12  EC:1, R:/submit-staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: invalid input syntax for integer: "EMP-00040"
+
+2025-11-08 12:49:13  EC:1, R:/submit-staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: invalid input syntax for integer: "EMP-00040"
+
+2025-11-08 12:50:20  EC:1, R:/submit-staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: invalid input syntax for integer: "EMP-00040"
+
+2025-11-08 12:56:41  EC:1, R:/submit-staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:SequelizeDatabaseError: invalid input syntax for integer: "EMP-00040"
+
+2025-11-08 12:58:19  EC:1, R:/submit-staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Assignment to constant variable.
+
+2025-11-08 12:58:33  EC:1, R:/submit-staff-attendance-values, F:submit_staff_attendance_values_func, DB:sps5_backup_17aug_2, UID:1, UN:HARMEET SINGH
+         ERROR:TypeError: Assignment to constant variable.
+

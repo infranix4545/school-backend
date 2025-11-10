@@ -1,0 +1,40 @@
+{
+  "email": "-",
+  "phone": "0",
+  "contact_person": "-",
+  "status": 1,
+  "deleted": false,
+  "admin_url": "-",
+  "bio_img": "",
+  "board_name": "-",
+  "id": 36,
+  "affiliation_no": "3435",
+  "name": "Harsh Kumar",
+  "password": "-",
+  "db_name": "",
+  "user_name": "-",
+  "website": "elstar.themenate.net",
+  "board": 1,
+  "short_name": "FAQ",
+  "branch_code": "435345",
+  "desc": "<p>test</p>",
+  "address": "First Floor, Y-Square, opp. S.K Motors\nFirst Floor, Y-Square, opp. S.K Motors",
+  "state": "Delhi",
+  "city": "New Delhi*",
+  "lat": 0,
+  "long": 0,
+  "logo_name": "Harsh_logo735734.png",
+  "cover_name": "Harsh_cover296699.png",
+  "login_img": "Harsh_login332612.png",
+  "updatedAt": "2025-03-03T12:11:22.490Z",
+  "createdAt": "2025-03-03T12:11:22.490Z",
+  "transport_exempt": {
+    "exempt_month": "4,5"
+  },
+  "rte": {
+    "amount": 500,
+    "fee_head": "-10",
+    "exemption": "0",
+    "fee_head_name": "Tuition Fee (RTE)"
+  }
+}

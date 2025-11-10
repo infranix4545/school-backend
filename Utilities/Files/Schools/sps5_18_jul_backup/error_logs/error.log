@@ -1,0 +1,18 @@
+2025-08-11 09:03:26  EC:0,R:create-transaction,F:create_transaction
+         ERROR:💥 Test error for logErrorToFile
+
+2025-08-11 09:11:51  EC:0,R:create-transaction,F:create_transaction
+         ERROR:💥 Test error for logErrorToFile
+
+2025-08-11 09:13:19  EC:0,R:create-transaction,F:create_transaction
+         ERROR:💥 Test error for logErrorToFile
+
+2025-08-11 09:15:28  EC:0,R:create-transaction,F:create_transaction
+         ERROR:💥 Test error for logErrorToFile
+
+2025-08-11 09:16:41  EC:0,R:create-transaction,F:create_transaction
+         ERROR:💥 Test error for logErrorToFile
+
+2025-08-11 09:17:54  EC:0,R:create-transaction,F:create_transaction
+         ERROR:💥 Test error for logErrorToFile
+

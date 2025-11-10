@@ -1,0 +1,40 @@
+{
+  "email": "-",
+  "phone": "0",
+  "contact_person": "-",
+  "status": 1,
+  "deleted": false,
+  "admin_url": "-",
+  "bio_img": "",
+  "board_name": "-",
+  "id": 79,
+  "affiliation_no": "213",
+  "name": "Harsh Kumar",
+  "password": "-",
+  "db_name": "",
+  "user_name": "-",
+  "website": "",
+  "board": 1,
+  "short_name": "dasdas",
+  "branch_code": "123123",
+  "desc": "<p>asdasdas</p>",
+  "address": "First Floor, Y-Square, opp. S.K Motors\nFirst Floor, Y-Square, opp. S.K Motors",
+  "state": "Uttar Pradesh",
+  "city": "Lucknow*",
+  "lat": 0,
+  "long": 0,
+  "logo_name": "Harsh_logo143224.png",
+  "cover_name": "Harsh_cover213436.png",
+  "login_img": "Harsh_login752291.png",
+  "updatedAt": "2025-04-08T06:52:11.462Z",
+  "createdAt": "2025-04-08T06:52:11.462Z",
+  "transport_exempt": {
+    "exempt_month": "4,5"
+  },
+  "rte": {
+    "amount": 500,
+    "fee_head": "-10",
+    "exemption": "0",
+    "fee_head_name": "Tuition Fee (RTE)"
+  }
+}
