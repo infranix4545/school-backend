@@ -16466,9 +16466,9 @@ const submit_staff_attendance_values_func = async (new_conn, req, res) => {
     }
     // Delete absent_staff data
     if (absent_staff.length > 0) {
-        data = await staff_attendence.destroy({
+       await staff_attendence.destroy({
         where: {
-          id: {
+          staff_id: {
             [Op.in]: absent_staff,
           },
         },
