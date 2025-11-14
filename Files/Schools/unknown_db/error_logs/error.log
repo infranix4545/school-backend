@@ -4,3 +4,27 @@
 2025-09-10 11:29:53  EC:1, R:/school-login, F:school_login_func, DB:undefined, UID:undefined, UN:
          ERROR:SequelizeDatabaseError: in an aggregate with DISTINCT, ORDER BY expressions must appear in argument list
 
+2025-11-13 07:15:43  EC:1, R:/school-login, F:school_login_func, DB:undefined, UID:undefined, UN:
+         ERROR:SequelizeDatabaseError: column "lastActiveAt" of relation "staffs" does not exist
+
+2025-11-13 07:16:57  EC:1, R:/school-login, F:school_login_func, DB:undefined, UID:undefined, UN:
+         ERROR:SequelizeDatabaseError: column "lastActiveAt" of relation "staffs" does not exist
+
+2025-11-13 07:17:51  EC:1, R:/school-login, F:school_login_func, DB:undefined, UID:undefined, UN:
+         ERROR:SequelizeDatabaseError: column "lastActiveAt" of relation "staffs" does not exist
+
+2025-11-13 07:26:32  EC:1, R:/school-login, F:school_login_func, DB:undefined, UID:undefined, UN:
+         ERROR:SequelizeDatabaseError: column "lastActiveAt" of relation "staffs" does not exist
+
+2025-11-13 07:26:57  EC:1, R:/school-login, F:school_login_func, DB:undefined, UID:undefined, UN:
+         ERROR:SequelizeDatabaseError: column "lastActiveAt" of relation "staffs" does not exist
+
+2025-11-13 07:31:49  EC:1, R:/school-login, F:school_login_func, DB:undefined, UID:undefined, UN:
+         ERROR:SequelizeDatabaseError: column "lastActiveAt" of relation "staffs" does not exist
+
+2025-11-13 07:32:50  EC:1, R:/school-login, F:school_login_func, DB:undefined, UID:undefined, UN:
+         ERROR:SequelizeDatabaseError: column "lastActiveAt" of relation "staffs" does not exist
+
+2025-11-13 07:36:09  EC:1, R:/school-login, F:school_login_func, DB:undefined, UID:undefined, UN:
+         ERROR:SequelizeDatabaseError: column "lastActiveAt" of relation "staffs" does not exist
+

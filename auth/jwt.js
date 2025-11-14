@@ -30,11 +30,11 @@ const userauth = async (req, res, next) => {
       return res.status(401).json({ success: false, message: "Invalid or expired token" });
     }
 
-    const user_name = payload.user_name;
+    const user_name = payload.email;
     if (!user_name) {
       return res.status(400).json({ success: false, message: "UserName missing in token" });
     }
-
+    
     const user = await staff_schema.findOne({
       where: { email: user_name },
     });

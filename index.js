@@ -30,21 +30,6 @@ app.use(
   })                                                                                                                                                                                                                                                                                                                                                                                                                                                  
 );
 
-// app.use(
-//   session({
-//     key: "userData",
-//     secret:
-//       "78h4f8hig54gwyiy@34yr43ukhtr32iuou4t4hgjbvtrhv784nio34itjhiu4gfc749bu42u3gut34",
-//     resave: false,
-//     saveUninitialized: false,
-//       cookie: {
-//       maxAge: 60 * 60 * 24 * 1000,
-//       httpOnly: true,
-//       sameSite: process.env.NODE_ENV === "production" ? "none" : "lax",
-//        secure: process.env.NODE_ENV === "production", // only true on HTTPS
-// },
-//   })
-// );
 
 app.use("/v1", router);
 app.use("/v1/files", express.static("./Files"));

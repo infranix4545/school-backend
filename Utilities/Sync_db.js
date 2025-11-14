@@ -102,9 +102,12 @@ const { account_ledger_modal } = require("../Modals/account_ledger");
 const { fee_due_month_wise_modal } = require("../Modals/fee_due_month_wise");
 const { prospectus_followup_Modal } = require("../Modals/prospectus_followup");
 const { loginHistoryModal } = require("../Modals/login_history");
+const  {staff_attendance_modal, staff_attendance_schema}=require('../Modals/staff_attendance')
 
 const table_array = [
   { table_name: "student_subjects", modal: student_subject_modal },
+  { table_name: "staff_attendances", modal:staff_attendance_schema },
+
   { table_name: "transaction_table", modal: transaction_modal },
   { table_name: "fine_table", modal: fine_modal },
   { table_name: "fine_late_fee", modal: fine_late_modal },
@@ -200,38 +203,24 @@ const table_array = [
 
 
 ];
-
-const sync_db = (db) => {
-  let n = 1;
-  return table_array.map(async (item) => {
-    const inc_counter =
-      item.table_name == "students"
-        ? {
-          initialAutoIncrement: 1000,
-        }
+const sync_db = async (db) => {
+  try {
+    table_array.forEach((item) => {
+      const inc_counter = item.table_name === "students"
+        ? { initialAutoIncrement: 1000 }
         : {};
-    try {
-      // console.log(db);
-      await db.define(item.table_name, item.modal, inc_counter);
-      if (n == table_array.length) {
-        db
-          .sync
-          ()
-          .then((res) => {
-            console.log("Successfully created and synced database!");
-          })
-          .catch((err) => {
-            console.log(err);
-          });
-        return;
-      } else {
-        n = parseInt(n) + 1;
-      }
-    } catch (error) {
-      console.log({ error, item });
-    }
-  });
+
+      db.define(item.table_name, item.modal, inc_counter);
+    });
+
+    await db.sync();
+
+    console.log("Successfully created and synced database!");
+  } catch (error) {
+    console.log("Sync error: ", error);
+  }
 };
+
 
 module.exports = {
   sync_db,

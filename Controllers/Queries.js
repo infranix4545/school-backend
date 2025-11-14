@@ -516,26 +516,9 @@ const school_login_func = async (req, res) => {
       );
 
 
-
+      console.log("result",result)
       // Generate JWT token
-      const token = jwt.sign({ user_name }, SECRET, { expiresIn: "20h", });
-
-      res.cookie("token", token, {
-        httpOnly: true,
-        secure: process.env.NODE_ENV === "production", // true on HTTPS only
-        sameSite: "none",                              // required for cross-origin
-        maxAge: 20 * 60 * 60 * 1000,                   // 1 day
-        path: "/",
-      });
-
-      const session_data = {
-        token: token,
-        name: result[0].Staff.name,
-        db_name: db_name,
-        id: result[0].Staff.id,
-        authority: ["School"],
-      };
-
+   
       // Get session years
       const session_table = new_conn.define("school_sessions", school_sessions_modal);
 
@@ -562,6 +545,30 @@ const school_login_func = async (req, res) => {
           email: result[0].Staff.email,
         }
         : null;
+
+
+
+            const token = jwt.sign(
+               { name: staff_data.name, email: staff_data.email },
+                   SECRET,
+                           { expiresIn: "20h" }
+                                     );
+
+      res.cookie("token", token, {
+        httpOnly: true,
+        secure: process.env.NODE_ENV === "production", // true on HTTPS only
+        sameSite: "none",                              // required for cross-origin
+        maxAge: 20 * 60 * 60 * 1000,                   // 1 day
+        path: "/",
+      });
+
+      const session_data = {
+        token: token,
+        name: result[0].Staff.name,
+        db_name: db_name,
+        id: result[0].Staff.id,
+        authority: ["School"],
+      };
 
       // **Process User Menu Data**
       const menuMap = new Map();
@@ -739,7 +746,7 @@ const school_login_func = async (req, res) => {
     } catch (err) {
       console.log(err);
       logErrorToFile('', 1, req, 'school_login_func', err)
-      return res.send({ status: 0, error: "Something went wrong" });
+      return res.send({ status: 0, error: err });
     }
   }
 };
@@ -7141,7 +7148,7 @@ const create_student_transport_func = async (new_conn, req, res) => {
     logErrorToFile('', 1, req, 'create_student_transport_func', error)
 
     await transaction.rollback();
-    return res.send({ status: 0 });
+    return res.send({ status: 0,  });
   }
 };
 
@@ -8377,35 +8384,7 @@ const get_student_fee_history_func = (new_conn, req, res) => {
   const { p_id, session_data } = req.body;
   const { session_year } = session_data;
 
-  // const sql = `
-  //   SELECT DISTINCT ON (tt.id) 
-  //       tt.id, 
-  //       tt.rct_id, 
-  //       tt.p_id, 
-  //       tt.paid_amt, 
-  //       tt.amt_due, 
-  //       tt.rebate, 
-  //       tt.exemption_amt, 
-  //       tt.installments, 
-  //       tt.installment_months, 
-  //       tt.collection_exec_id, 
-  //       tt.session, 
-  //       tt.txn_no, 
-  //       tt.balance, 
-  //       tt.cancel_status, 
-  //       tt.txn_date, 
-  //       tt.fee_remark, 
-  //       tt.pay_mode, 
-  //       tt.cancelled_by_id, 
-  //       tt.cancel_remark, 
-  //       tt.cancel_date
-  //   FROM transaction_tables tt
-  //   LEFT JOIN fee_installments fi
-  //   ON fi.installment_no = ANY (string_to_array(tt.installments, ',')::int[])
-  //   AND fi.session = :session_year
-  //   WHERE tt.p_id = :p_id
-  //   ORDER BY tt.id DESC;
-  // `;
+
   const sql = `
     SELECT
     tt.id, tt.rct_id, tt.p_id, tt.paid_amt, tt.amt_due, tt.rebate, tt.exemption_amt,
@@ -16180,7 +16159,6 @@ const get_class_students_func = async (new_conn, req, res) => {
     query_text,
   } = req.body;
   const { session_year } = session_data;
-
   const promotion_table = new_conn.define("promotion_table", promotion_Modal);
   const students = new_conn.define("students", student_modal);
   const m_attendence = new_conn.define("m_attendance", attendance_modal);
@@ -16367,7 +16345,7 @@ const get_staff_attendance_func = async (new_conn, req, res) => {
         AND s.status = 1 
         AND s.staff_type = :staff_type
 
-      ORDER BY s.staff_type, s.department ASC;
+       ORDER BY s.staff_type, s.department ASC;
     `;
 
     const results = await new_conn.query(sql, {
@@ -25946,13 +25924,13 @@ const staff_wise_attendence = async (new_conn, req, res) => {
 
     //  Perform JOIN query
     const staffWithAttendance = await Staff.findAll({
-      where: { status: 1 },
+      where: { status: 1,deleted:false },
       attributes: ["id", "name", "staff_type"],
       include: [
         {
           model: StaffAttendance,
           required: false, // LEFT JOIN (includes absent too)
-          where: { present_date: date },
+          where: { present_date: date, },
           attributes: ["present_date"],
         },
       ],
